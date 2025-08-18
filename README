@@ -1,4 +1,9 @@
-```md
+
+
+<p align="center">
+  <img src="../figuras_exportadas/Churn-rate.png" alt="Descripción" width="400"/>
+</p>
+
 # Análisis de Evasión de Clientes (Churn) – Telecom X
 
 <p align="center">
@@ -64,8 +69,6 @@ Para instalar todas las dependencias necesarias, ejecuta el siguiente comando en
 pip install -r requirements.txt
 ```
 
----
-
 ## 📈 Análisis Realizado
 
 ### 1. **Importación y Normalización de Datos**
@@ -93,28 +96,50 @@ pip install -r requirements.txt
 
 ## 📊 Resultados Obtenidos y su Interpretación
 
-- **Tasa de evasión:** El 26.5% de los clientes han abandonado la empresa.
-- **Edad:** Solo el 16% de los clientes son adultos mayores, pero no son el grupo con mayor evasión.
-- **Tipo de contrato:** Los contratos mensuales presentan una tasa de evasión significativamente mayor.
-- **Permanencia:** Los clientes con menor antigüedad (menos de 12 meses) tienen mayor probabilidad de abandonar.
-- **Servicios adicionales:** Los clientes que contratan servicios como soporte técnico o protección de dispositivos presentan menor churn.
-- **Cargos:** Los clientes que abandonan tienden a tener cargos mensuales ligeramente superiores.
-- **Visualizaciones:** Se generaron gráficos claros y exportables que resumen los principales hallazgos.
+- **Tasa de evasión:** <br>
+El 26.5% de los clientes han abandonado la empresa.
+- **Edad:** <br>
+Solo el 16% de los clientes son adultos mayores, pero no son el grupo con mayor evasión.
+- **Tipo de contrato:** <br>
+Los contratos mensuales presentan una tasa de evasión significativamente mayor.
+- **Permanencia:** <br>
+Los clientes con menor antigüedad (menos de 12 meses) tienen mayor probabilidad de abandonar.
+- **Servicios adicionales:** <br>
+Los clientes que contratan servicios como soporte técnico o protección de dispositivos presentan menor churn.
+- **Cargos:** <br>
+Los clientes que abandonan tienden a tener cargos mensuales ligeramente superiores.
+- **Visualizaciones:** <br>
+Se generaron gráficos claros y exportables que resumen los principales hallazgos.
 
 ---
+## 💡 Recomendaciones
 
-## 📦 Ejecución de código y ejemplos
-
-El notebook contiene ejemplos prácticos de manipulación y análisis de datos, como la inspección de registros individuales:
-
-```python
-df_norm.iloc[6]
+```md
+1. Fomentar contratos a largo plazo
 ```
+Ofrecer incentivos para que los clientes elijan contratos anuales o bianuales puede reducir la evasión.
 
-Este comando permite visualizar todos los valores de la séptima fila del DataFrame `df_norm`, útil para inspeccionar el contenido de un registro específico tras la normalización y limpieza de datos.
+```md
+2. Programas de retención para nuevos clientes
+``` 
+Implementar campañas de bienvenida y seguimiento durante los primeros meses.
+
+```md
+3. Promover servicios adicionales
+```
+Incentivar la contratación de servicios de valor agregado (soporte, protección) para aumentar la fidelización.
+
+```md
+4. Monitorear clientes con cargos altos
+```
+Identificar y contactar proactivamente a clientes con cargos mensuales elevados para ofrecerles planes personalizados.
+
+```md
+5. Análisis continuo
+```
+Mantener el monitoreo de patrones de churn y actualizar los modelos con nuevos datos para anticipar tendencias.
 
 ---
-
 ## 📜 Licencia
 
 Este proyecto está licenciado bajo la Licencia MIT.
@@ -125,5 +150,3 @@ Este proyecto está licenciado bajo la Licencia MIT.
 
 Agradezco a **Alura LATAM** por brindar una plataforma de aprendizaje de alta calidad, que me permitió desarrollar y profundizar mis habilidades en análisis de datos y ciencia de datos aplicada a problemas reales de negocio.
 
----
-```
